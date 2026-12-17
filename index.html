@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#5b43d8">
+<meta name="description" content="Practica álgebra, geometría y trigonometría para el concurso. Califica cada respuesta, revisa el procedimiento y repasa tus errores.">
+<title>Reto Matemático · Práctica de concurso</title>
+<link rel="icon" href="./marca.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./estilos.css">
+<script defer src="./banco.js"></script>
+<script defer src="./figuras.js"></script>
+<script defer src="./contenido.js"></script>
+<script defer src="./app.js"></script>
+</head>
+<body>
+<header class="topbar"><div class="wrap top">
+ <a class="brand" href="#practica"><img alt="" src="./marca.svg" width="40" height="40">Reto Matemático</a>
+ <nav aria-label="Principal">
+  <a href="#practica" data-tab="practica"><i data-icon="book"></i>Práctica</a>
+  <a href="#resultados" data-tab="resultados"><i data-icon="bars"></i>Resultados</a>
+ </nav>
+ <div class="actions">
+  <button class="iconbtn help" type="button" aria-label="Ayuda" data-action="help" title="Ayuda"><i data-icon="help"></i></button>
+  <button class="new mainbtn" type="button" data-action="new"><i data-icon="plus"></i>Nueva práctica</button>
+ </div>
+</div></header>
+<main class="wrap">
+ <div id="warning" role="alert"></div>
+ <section class="banner" aria-labelledby="heading">
+  <div class="graph"></div><img src="./portada.svg" class="art" alt="">
+  <div class="titles">
+   <div class="eyebrow"><i data-icon="cup"></i>Repaso para concurso</div>
+   <h1 id="heading">Álgebra y geometría</h1>
+   <div class="meta" id="meta"></div>
+  </div>
+ </section>
+ <div id="workspace"></div>
+ <noscript>Activa JavaScript en tu navegador para resolver los ejercicios.</noscript>
+</main>
+<dialog id="modal" aria-labelledby="dialogTitle"></dialog>
+<div class="sr" role="status" aria-live="polite" id="live"></div>
+</body>
+</html>
