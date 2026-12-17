@@ -2,7 +2,7 @@
 
 [Entrar a la práctica](https://gilbertomendozaaragon.github.io/reto-matematico/)
 
-Repaso de concurso con 65 ejercicios de álgebra y 13 de geometría y trigonometría. Las opciones se mezclan en cada práctica. La calificación se hace en el dispositivo y el avance de la sesión se conserva en el navegador. No se piden datos personales.
+Repaso de concurso con 65 ejercicios de álgebra y 16 de geometría y trigonometría. Las opciones se mezclan en cada práctica. La calificación se hace en el dispositivo y el avance de la sesión se conserva en el navegador. No se piden datos personales.
 
 ## Cómo practicar
 
@@ -18,7 +18,7 @@ El porcentaje de avance usa el total de la práctica. El porcentaje de aciertos 
 La colección está separada de la interfaz. Se puede enviar al responsable del sitio otra foto o un PDF para su digitalización, verificación matemática y publicación en la misma dirección.
 
 1. Transcribe cada reactivo en [banco.js](banco.js) en un bloque de texto de `HOJAS`. Reutiliza el encabezado de un tema o agrega uno con el formato de abajo.
-2. Conserva identificadores únicos. La letra de materia junto con el número original identifica al ejercicio. Para continuar la numeración de este banco corresponden A66 y G14. No reasignes números publicados.
+2. Conserva identificadores únicos. La letra de materia junto con el número original identifica al ejercicio. Para continuar la numeración de este banco corresponden A66 y G17. No reasignes números publicados.
 3. Escribe las cuatro opciones en el orden de la hoja digitalizada y usa la última columna para indicar la clave en ese orden. La aplicación se ocupa de mezclar las respuestas.
 4. Añade los pasos de resolución, comprueba la respuesta y revisa las figuras en pantalla grande y pequeña. Los temas y los contadores se actualizan a partir de los datos.
 5. Publica los cambios en la rama `main`. Los alumnos que tengan una práctica en curso podrán ver las incorporaciones al elegir **Nueva práctica** después de recargar la página.
@@ -44,3 +44,4 @@ Usa `A` para álgebra o `G` para geometría. Los sistemas se escriben con una ec
 Este sitio estático funciona con los archivos de este directorio, sin compilación ni bibliotecas externas. Abre `index.html` en un navegador actual para probarlo. El contenido matemático se procesa en [contenido.js](contenido.js). La interacción y la calificación están en [app.js](app.js).
 
 Tipografías incluidas en el sitio mediante subconjuntos de [DM Sans](OFL.txt) y [Latin Modern Math](LICENCIA.txt).
+

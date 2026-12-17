@@ -418,4 +418,27 @@ String.raw`
 - Despeja el coseno en la ley de cosenos. $\cos(α)=\frac{20^2+10^2-12^2}{2(20)(10)}=\frac{356}{400}=0.89$.
 - Aplica el coseno inverso en grados. $α=\arccos(0.89)≈27.1268°$. La opción más cercana es $27.12°$.
 ! La opción de la hoja trunca a centésimas. El ángulo redondeado es $27.13°$.
+
+# G|Cálculo de áreas|Determinar el área del paralelogramo mostrado en la figura. Selecciona la respuesta correcta.
+14|@g14|A=120\,\mathrm{cm}^2|A=93.7\,\mathrm{cm}^2|A=70.53\,\mathrm{cm}^2|A=80.4\,\mathrm{cm}^2|C
+- La altura del paralelogramo es la componente perpendicular del lado de 10 cm. $h=10\sin(36°)≈5.87785$ cm.
+- Multiplica la base por la altura. $A=12·10\sin(36°)≈70.5342$ cm².
+- Redondeando a centésimas, $A=70.53$ cm².
+
+# G|Cálculo de áreas|De la siguiente figura, determinar los valores de A₁, A₂ y A₃.
+15|@g15|A_1=390\,\mathrm{cm}^2,A_2=520\,\mathrm{cm}^2,A_3=520\,\mathrm{cm}^2|A_1=520\,\mathrm{cm}^2,A_2=260\,\mathrm{cm}^2,A_3=390\,\mathrm{cm}^2|A_1=780\,\mathrm{cm}^2,A_2=520\,\mathrm{cm}^2,A_3=720\,\mathrm{cm}^2|A_1=520\,\mathrm{cm}^2,A_2=260\,\mathrm{cm}^2,A_3=520\,\mathrm{cm}^2|B
+- De acuerdo con la simetría del dibujo, la altura del rectángulo es $13+13=26$ cm. La diagonal horizontal del rombo mide $60-20=40$ cm.
+- El área del rombo es $A_1=\frac{40·26}{2}=520$ cm².
+- La base superior del triángulo mide 40 cm y su altura es 13 cm. $A_2=\frac{40·13}{2}=260$ cm².
+- La región A₃ es un trapecio con lados paralelos de 13 y 26 cm, separados 20 cm. $A_3=\frac{(13+26)·20}{2}=390$ cm².
+! Se interpreta la figura como un rombo centrado en altura, y el segmento de 20 cm como el ancho del trapecio, tal como sugiere la hoja.
+
+# G|Cálculo de áreas|De la siguiente figura, determinar la longitud de la banda y el área de cada polea. Considerar π = 3.1416.
+16|@g16|L=5\,\mathrm{m},A=1.5\,\mathrm{m}^2|L=4\,\mathrm{m},A=0.78\,\mathrm{m}^2|L=5\,\mathrm{m},A=1\,\mathrm{m}^2|L=7.14\,\mathrm{m},A=0.78\,\mathrm{m}^2|D
+- Convierte el radio de cada polea: $50\,\mathrm{cm}=0.5\,\mathrm{m}$. La banda tiene dos tramos rectos de 2 m y dos semicircunferencias, equivalentes a una circunferencia completa.
+- Calcula la longitud: $L=2(2)+2π(0.5)=7.1416$ m, es decir, 7.14 m.
+- El área de cada polea es $A=π(0.5)^2=0.7854$ m².
+- La opción impresa utiliza 0.78 m² y 7.14 m; es la que corresponde.
+! La hoja trunca el área a 0.78 m². Si redondeas a centésimas, obtienes 0.79 m².
 `];
+

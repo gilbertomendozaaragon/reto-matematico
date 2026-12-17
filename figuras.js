@@ -51,7 +51,20 @@ const FIGURAS = {
  g13: ['Triángulo con base de 20 m, lado izquierdo de 12 m y lado derecho de 10 m. α está entre los lados de 20 m y 10 m.',
  'M33 141L197 56 327 141Z',
  'M277 141A50 50 0 0 1 285 114',
- '91,84,12 m|285,90,10 m|180,165,20 m|256,131,α']
+ '91,84,12 m|285,90,10 m|180,165,20 m|256,131,α'],
+
+ g14: ['Paralelogramo de base 12 cm y lado de 10 cm, con ángulo interior inferior izquierdo de 36°.',
+ 'M38 150H241L322 91H119Z',
+ 'M70 150A32 32 0 0 0 64 131',
+ '220,79,12 cm|294,137,10 cm|91,140,36°'],
+ g15: ['Rectángulo de 60 cm de ancho. La mitad de la altura mide 13 cm; la región derecha tiene un ancho de 20 cm. A₁ es el rombo, A₂ el triángulo superior derecho y A₃ el trapecio inferior derecho.',
+ 'M62 45H322V157H62ZM62 101L148.67 45 235.33 101 148.67 157ZM235.33 101L322 45M235.33 101V157M62 175H322M62 170V180M322 170V180M235.33 143H322M235.33 139V147M322 139V147',
+ 'M62 101L148.67 45 235.33 101 148.67 157ZM235.33 101L322 45',
+ '28,78,13 cm|149,107,A₁|241,69,A₂|284,125,A₃|279,139,20 cm|192,191,60 cm','M12 45H62M12 101H62M62 157V174M322 157V174'],
+ g16: ['Dos poleas circulares iguales de radio 50 cm, unidas por una banda con dos segmentos rectos de 2 m.',
+ 'M14 98a48 48 0 1 0 96 0a48 48 0 1 0 -96 0M250 98a48 48 0 1 0 96 0a48 48 0 1 0 -96 0',
+ 'M62 50H298A48 48 0 0 1 298 146H62A48 48 0 0 1 62 50',
+ '180,37,2 m|322,88,50 cm','M298 98H346']
 };
 function diagram(key) {
   const [title, outline, emphasis, labels, dashed] = FIGURAS[key];
@@ -66,3 +79,4 @@ function diagram(key) {
     <path d="${emphasis}" stroke="#6244dc" stroke-width="2.6"/></g>
     <g text-anchor="middle" fill="#1e2749" font-size="16">${mark}</g></svg>`;
 }
+
